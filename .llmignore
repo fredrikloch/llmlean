@@ -1,0 +1,57 @@
+# .llmignore — files and directories to exclude from LLM context
+# Syntax: same as .gitignore (gitignore wildmatch patterns)
+
+# Dependency directories
+node_modules/
+.venv/
+venv/
+env/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Lock files (large, auto-generated)
+*.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Minified / compiled assets
+*.min.js
+*.min.css
+*.map
+
+# Database migrations (often large and auto-generated)
+migrations/
+alembic/versions/
+
+# Test coverage and reports
+.coverage
+htmlcov/
+coverage.xml
+.pytest_cache/
+
+# Editor and OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Version control
+.git/
+
+# Logs
+*.log
+logs/
